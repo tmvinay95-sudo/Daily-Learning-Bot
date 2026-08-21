@@ -1,0 +1,16 @@
+cat > .gitignore << 'EOF'
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Secrets
+*.key
+*.pem
+*.p12
+
+# IDE
+.vscode/
+.idea/
+EOF
